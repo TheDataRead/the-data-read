@@ -1,0 +1,221 @@
+Country,Share of all CO2 1750-2025 (%),Share of CO2 in 2025 (%),Cumulative CO2 (million tonnes)
+United States,23.28,12.91,439343.34
+China,15.82,31.84,298480.41
+Russia,6.55,4.53,123573.63
+Germany,5.09,1.47,96099.88
+United Kingdom,4.28,0.82,80661.91
+Japan,3.78,2.46,71266.98
+India,3.67,8.22,69189.53
+France,2.14,0.66,40376.34
+Canada,1.92,1.4,36257.67
+Ukraine,1.65,0.36,31090.25
+Poland,1.56,0.73,29331.8
+Italy,1.39,0.75,26291.52
+South Africa,1.24,1.18,23345.84
+Iran,1.2,2.19,22582.51
+Mexico,1.18,1.21,22324.8
+South Korea,1.13,1.49,21251.5
+Australia,1.08,0.97,20404.21
+Brazil,0.99,1.27,18717.54
+Saudi Arabia,0.98,1.64,18550.41
+Indonesia,0.97,2.11,18246.28
+Spain,0.84,0.54,15800.86
+Kazakhstan,0.8,0.8,15162.57
+Turkey,0.7,1.25,13276.95
+Belgium,0.69,0.22,13058.88
+Netherlands,0.66,0.3,12408.21
+Czechia,0.66,0.2,12395.88
+Taiwan,0.55,0.64,10334.53
+Argentina,0.5,0.45,9440.68
+Romania,0.47,0.16,8783.3
+Thailand,0.45,0.66,8419.67
+Venezuela,0.44,0.26,8240.82
+Egypt,0.41,0.63,7676.2
+Malaysia,0.39,0.79,7426.93
+Uzbekistan,0.36,0.32,6832.54
+Pakistan,0.32,0.54,6069.13
+Vietnam,0.32,0.96,6055.84
+United Arab Emirates,0.31,0.6,5933.95
+Iraq,0.31,0.65,5821.2
+Austria,0.31,0.14,5820.11
+Algeria,0.3,0.53,5717.7
+North Korea,0.29,0.16,5541.83
+Hungary,0.28,0.1,5259.1
+Sweden,0.27,0.1,5153.49
+Belarus,0.27,0.14,5111.82
+Nigeria,0.26,0.36,4842.0
+Greece,0.23,0.14,4332.22
+Denmark,0.22,0.06,4180.79
+Philippines,0.22,0.43,4126.54
+Slovakia,0.22,0.07,4078.97
+Bulgaria,0.21,0.09,3967.23
+Colombia,0.21,0.25,3957.79
+Kuwait,0.21,0.29,3904.97
+Chile,0.18,0.2,3369.43
+Finland,0.18,0.08,3359.27
+Switzerland,0.17,0.08,3159.66
+Serbia,0.16,0.11,2987.74
+Portugal,0.15,0.1,2803.68
+Norway,0.15,0.09,2794.16
+Turkmenistan,0.15,0.22,2777.23
+Israel,0.14,0.15,2722.98
+Azerbaijan,0.14,0.1,2649.4
+Libya,0.14,0.2,2588.73
+Qatar,0.13,0.25,2495.01
+Ireland,0.13,0.08,2384.04
+Singapore,0.12,0.14,2346.08
+Peru,0.12,0.18,2189.89
+Bangladesh,0.11,0.3,2127.64
+Morocco,0.11,0.18,2082.21
+New Zealand,0.11,0.08,2039.71
+Syria,0.11,0.07,2033.36
+Cuba,0.1,0.06,1813.91
+Hong Kong,0.09,0.08,1760.14
+Oman,0.09,0.23,1756.21
+Trinidad and Tobago,0.09,0.08,1742.66
+Estonia,0.09,0.02,1660.98
+Lithuania,0.08,0.03,1579.96
+Ecuador,0.08,0.12,1415.7
+Moldova,0.07,0.01,1328.19
+Croatia,0.06,0.05,1201.99
+Bahrain,0.06,0.1,1170.2
+Tunisia,0.06,0.08,1088.32
+Bosnia and Herzegovina,0.06,0.05,1060.04
+Latvia,0.05,0.02,958.81
+Slovenia,0.05,0.03,920.99
+Kyrgyzstan,0.05,0.03,883.24
+Dominican Republic,0.05,0.09,894.89
+Zimbabwe,0.04,0.04,851.95
+Jordan,0.04,0.07,827.24
+Lebanon,0.04,0.04,811.67
+Yemen,0.04,0.05,788.86
+Angola,0.04,0.06,776.81
+Mongolia,0.04,0.11,781.74
+Luxembourg,0.04,0.02,782.83
+Myanmar,0.04,0.09,766.01
+Bolivia,0.04,0.07,664.92
+Georgia,0.04,0.03,663.09
+Sri Lanka,0.03,0.05,579.5
+Kenya,0.03,0.06,573.54
+Curacao,0.03,0.0,555.88
+North Macedonia,0.03,0.02,544.65
+Tajikistan,0.03,0.03,519.2
+Guatemala,0.03,0.06,534.86
+Sudan,0.03,0.03,522.15
+Jamaica,0.03,0.02,483.53
+Uruguay,0.02,0.02,478.36
+Ghana,0.02,0.07,457.66
+Brunei,0.02,0.03,437.07
+Cote d'Ivoire,0.02,0.05,417.77
+Armenia,0.02,0.02,414.18
+Panama,0.02,0.03,367.94
+Ethiopia,0.02,0.05,351.53
+Tanzania,0.02,0.05,360.21
+Honduras,0.02,0.04,322.81
+Albania,0.02,0.01,318.41
+Cyprus,0.02,0.02,326.06
+Gabon,0.02,0.01,299.16
+Senegal,0.02,0.04,310.85
+Zambia,0.02,0.03,306.74
+Cameroon,0.02,0.02,308.48
+Costa Rica,0.02,0.02,297.38
+Cambodia,0.02,0.07,290.62
+El Salvador,0.01,0.02,272.83
+Laos,0.01,0.06,268.22
+Afghanistan,0.01,0.03,243.88
+Mozambique,0.01,0.02,229.28
+Papua New Guinea,0.01,0.02,217.9
+Democratic Republic of Congo,0.01,0.01,235.02
+Paraguay,0.01,0.02,219.14
+Nepal,0.01,0.04,232.34
+Nicaragua,0.01,0.02,204.14
+Congo,0.01,0.02,190.35
+Botswana,0.01,0.02,193.67
+New Caledonia,0.01,0.01,170.33
+Bahamas,0.01,0.01,174.83
+Equatorial Guinea,0.01,0.02,166.63
+Iceland,0.01,0.01,172.53
+Reunion,0.01,0.01,141.85
+Benin,0.01,0.02,140.28
+Suriname,0.01,0.01,128.56
+Uganda,0.01,0.02,138.4
+Mauritius,0.01,0.01,137.79
+Montenegro,0.01,0.01,132.16
+Guyana,0.01,0.01,119.0
+Guinea,0.01,0.01,111.41
+Mauritania,0.01,0.02,106.27
+Malta,0.01,0.0,111.13
+Madagascar,0.01,0.01,116.31
+Mali,0.01,0.02,108.18
+Guadeloupe,0.0,0.0,94.22
+Haiti,0.0,0.0,86.28
+Martinique,0.0,0.0,96.08
+Namibia,0.0,0.01,90.97
+Burkina Faso,0.0,0.02,95.71
+Togo,0.0,0.01,79.88
+Aruba,0.0,0.0,76.83
+Sint Maarten (Dutch part),0.0,0.0,82.26
+Palestine,0.0,0.01,81.16
+Malawi,0.0,0.0,59.59
+Liberia,0.0,0.0,51.34
+Macao,0.0,0.0,57.08
+Chad,0.0,0.01,51.85
+Barbados,0.0,0.0,64.89
+South Sudan,0.0,0.01,54.91
+Niger,0.0,0.01,62.12
+Fiji,0.0,0.0,55.14
+Bermuda,0.0,0.0,30.86
+Greenland,0.0,0.0,34.91
+Bhutan,0.0,0.0,32.27
+Sierra Leone,0.0,0.0,44.34
+Rwanda,0.0,0.0,39.32
+Maldives,0.0,0.01,36.46
+Somalia,0.0,0.0,42.53
+Faroe Islands,0.0,0.0,34.09
+Eswatini,0.0,0.0,45.97
+French Polynesia,0.0,0.0,35.85
+French Guiana,0.0,0.0,30.19
+Belize,0.0,0.0,23.36
+Bonaire Sint Eustatius and Saba,0.0,0.0,11.01
+Antigua and Barbuda,0.0,0.0,26.24
+Andorra,0.0,0.0,17.17
+East Timor,0.0,0.0,12.01
+Djibouti,0.0,0.0,21.79
+Cape Verde,0.0,0.0,17.71
+Gambia,0.0,0.0,18.47
+Burundi,0.0,0.0,16.76
+Central African Republic,0.0,0.0,12.59
+Eritrea,0.0,0.0,20.14
+Grenada,0.0,0.0,9.88
+Liechtenstein,0.0,0.0,10.06
+Lesotho,0.0,0.0,20.98
+Saint Lucia,0.0,0.0,17.04
+Solomon Islands,0.0,0.0,14.22
+Seychelles,0.0,0.0,16.78
+Palau,0.0,0.0,11.73
+Anguilla,0.0,0.0,3.73
+Antarctica,0.0,0.0,0.15
+Guinea-Bissau,0.0,0.0,8.58
+Cook Islands,0.0,0.0,2.72
+Comoros,0.0,0.0,8.11
+British Virgin Islands,0.0,0.0,6.16
+Christmas Island,0.0,0.0,1.24
+Dominica,0.0,0.0,5.63
+Kiribati,0.0,0.0,2.37
+Marshall Islands,0.0,0.0,4.17
+Niue,0.0,0.0,0.29
+Mayotte,0.0,0.0,7.89
+Montserrat,0.0,0.0,1.66
+Nauru,0.0,0.0,4.98
+Micronesia (country),0.0,0.0,5.09
+Samoa,0.0,0.0,8.13
+Saint Kitts and Nevis,0.0,0.0,8.23
+Saint Helena,0.0,0.0,0.43
+Sao Tome and Principe,0.0,0.0,4.12
+Saint Pierre and Miquelon,0.0,0.0,3.91
+Saint Vincent and the Grenadines,0.0,0.0,8.18
+Tonga,0.0,0.0,5.06
+Tuvalu,0.0,0.0,0.31
+Turks and Caicos Islands,0.0,0.0,8.09
+Vanuatu,0.0,0.0,6.24
+Wallis and Futuna,0.0,0.0,0.89
