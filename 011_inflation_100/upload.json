@@ -1,0 +1,16 @@
+{
+  "title": "What does $100 from your birth year buy today? Find your number",
+  "description": "What would $100 from the year you were born buy today? US prices, from the consumer price index (CPI-U).\n\nTo match $100 from... you'd need this in October 2026:\n- 1913: $3,415\n- 1960: $1,141\n- 1970: $869\n- 1980: $410\n- 1990: $258\n- 2000: $196\n- 2010: $155\n- 2020: $130\n\nComment your birth year and your number.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: US Bureau of Labor Statistics, CPI-U all items (via https://github.com/datasets/cpi-us), 1913 to October 2026.\nNotes: Uses each year's average index vs the latest month. Some prices rose far more than others.\n\nEvery number is computed from the data linked above.\n\n#inflation #money #shorts",
+  "tags": [
+    "inflation",
+    "CPI",
+    "cost of living",
+    "purchasing power",
+    "birth year",
+    "prices",
+    "US economy",
+    "data visualization"
+  ],
+  "pinned_comment": "Comment your birth year and your number. Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
