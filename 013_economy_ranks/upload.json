@@ -1,0 +1,16 @@
+{
+  "title": "India jumped from 13th to 5th. The world's biggest economies, 2000 vs 2023",
+  "description": "Who climbed the ranks of the world's biggest economies?\n\nTop 5 in 2000: US, Japan, Germany, UK, France (China 6th, $1.21 trillion)\nTop 5 in 2023: US ($27.36 trillion), China ($17.79 trillion), Germany, Japan, India\n\nRank moves, 2000 to 2023:\n- India: 13th to 5th\n- China: 6th to 2nd\n- Russia: 20th to 11th\n- Indonesia: 27th to 16th\n- Japan: 2nd to 4th\n\nFind your country in the table and tell us where it ranks.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank, GDP in current US dollars (via https://github.com/datasets/gdp), 2000-2023.\nNotes: Nominal GDP in current US dollars; moves with exchange rates and isn't adjusted for inflation.\n\nEvery number is computed from the data linked above.\n\n#gdp #economy #shorts",
+  "tags": [
+    "GDP",
+    "biggest economies",
+    "India economy",
+    "China economy",
+    "world economy",
+    "economic growth",
+    "GDP ranking",
+    "data visualization"
+  ],
+  "pinned_comment": "Where does your country rank? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}

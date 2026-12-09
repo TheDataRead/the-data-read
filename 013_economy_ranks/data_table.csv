@@ -1,0 +1,207 @@
+Country Name,GDP 2000 (billion US$),GDP 2023 (billion US$)
+United States,10251.0,27360.9
+China,1211.3,17794.8
+Germany,1948.0,4456.1
+Japan,4968.4,4212.9
+India,468.4,3549.9
+United Kingdom,1665.5,3340.0
+France,1365.6,3030.9
+Italy,1146.7,2254.9
+Brazil,655.4,2173.7
+Canada,744.8,2140.1
+Russian Federation,259.7,2021.4
+Mexico,742.1,1788.9
+Australia,416.2,1723.8
+"Korea, Rep.",576.2,1712.8
+Spain,598.4,1580.7
+Indonesia,165.0,1371.2
+Netherlands,417.5,1118.1
+Turkiye,274.3,1108.0
+Saudi Arabia,189.5,1067.6
+Switzerland,279.2,884.9
+Poland,172.2,811.2
+Argentina,284.2,640.6
+Belgium,236.8,632.2
+Sweden,262.8,593.3
+Ireland,100.2,545.6
+Austria,197.3,516.0
+Thailand,126.4,514.9
+Israel,136.0,509.9
+United Arab Emirates,104.3,504.2
+Singapore,96.1,501.4
+Norway,171.5,485.5
+Bangladesh,53.4,437.4
+Philippines,83.7,437.1
+Viet Nam,31.2,429.7
+Denmark,164.2,404.2
+"Iran, Islamic Rep.",109.6,401.5
+Malaysia,93.8,399.6
+"Egypt, Arab Rep.",99.8,395.9
+"Hong Kong SAR, China",171.7,382.1
+South Africa,151.8,377.8
+Colombia,99.9,363.5
+Nigeria,69.2,362.8
+Romania,37.3,351.0
+Pakistan,99.5,338.4
+Chile,78.3,335.5
+Czechia,61.8,330.9
+Finland,126.0,300.2
+Portugal,118.6,287.1
+Peru,51.7,267.6
+Kazakhstan,18.3,261.4
+New Zealand,52.6,253.5
+Iraq,48.4,250.8
+Algeria,54.8,239.9
+Greece,130.5,238.2
+Hungary,47.2,212.4
+Ukraine,32.4,178.8
+Ethiopia,8.2,163.7
+Kuwait,37.7,161.8
+Morocco,43.0,141.1
+Slovak Republic,29.2,132.8
+Dominican Republic,24.3,121.4
+Ecuador,17.5,118.8
+Puerto Rico,61.7,117.9
+Sudan,12.3,109.3
+Oman,19.5,108.2
+Kenya,12.7,107.4
+Guatemala,19.3,102.1
+Bulgaria,13.2,101.6
+Uzbekistan,13.8,90.9
+Costa Rica,15.0,86.5
+Luxembourg,21.2,85.8
+Angola,9.1,84.7
+Sri Lanka,16.3,84.4
+Panama,12.3,83.4
+Croatia,22.1,82.7
+Tanzania,13.4,79.2
+Cote d'Ivoire,16.6,78.8
+Lithuania,11.5,77.8
+Uruguay,22.8,77.2
+Ghana,5.0,76.4
+Serbia,6.9,75.2
+Azerbaijan,5.3,72.4
+Belarus,12.7,71.9
+Slovenia,20.3,68.2
+"Congo, Dem. Rep.",19.1,66.4
+Myanmar,8.9,64.8
+Turkmenistan,2.9,59.9
+Jordan,8.5,50.8
+Libya,38.3,50.5
+Uganda,6.2,49.3
+Tunisia,21.5,48.5
+Cameroon,10.6,47.9
+"Macao SAR, China",6.8,47.1
+Bolivia,8.4,45.8
+Latvia,8.0,43.6
+Bahrain,9.1,43.2
+Paraguay,8.9,43.0
+Nepal,5.5,40.9
+Estonia,5.7,40.7
+Honduras,7.2,34.4
+El Salvador,11.8,34.0
+Cyprus,10.0,32.2
+Cambodia,3.7,31.8
+Iceland,9.0,31.0
+Senegal,6.0,31.0
+Papua New Guinea,3.5,30.9
+Georgia,3.1,30.5
+Zambia,3.6,28.2
+Trinidad and Tobago,8.2,28.1
+Bosnia and Herzegovina,5.6,27.1
+Zimbabwe,6.7,26.5
+Armenia,1.9,24.2
+Guinea,4.4,23.6
+Albania,3.5,23.0
+Malta,4.1,21.0
+Mali,3.0,20.9
+Mozambique,5.9,20.6
+Gabon,5.1,20.5
+Burkina Faso,3.0,20.3
+Mongolia,1.1,19.9
+Haiti,6.8,19.9
+Benin,3.5,19.7
+Botswana,5.8,19.4
+Jamaica,9.0,19.4
+Nicaragua,5.1,17.8
+West Bank and Gaza,4.3,17.4
+Guyana,0.7,16.8
+Niger,2.2,16.8
+Moldova,1.3,16.5
+Madagascar,4.6,16.0
+Lao PDR,1.7,15.8
+"Congo, Rep.",3.2,15.3
+Brunei Darussalam,6.0,15.1
+North Macedonia,3.8,14.8
+Mauritius,4.7,14.4
+"Bahamas, The",8.1,14.3
+Rwanda,2.1,14.1
+Malawi,2.5,14.1
+Kyrgyz Republic,1.4,14.0
+Chad,1.4,13.1
+Namibia,3.9,12.4
+Equatorial Guinea,1.0,12.1
+Tajikistan,0.9,12.1
+Somalia,3.4,11.7
+Mauritania,1.8,10.5
+Kosovo,,10.4
+Togo,2.1,9.2
+Montenegro,1.0,7.4
+Maldives,0.6,6.6
+Barbados,3.1,6.4
+Fiji,1.7,5.5
+Eswatini,1.7,4.6
+Liberia,0.9,4.3
+Djibouti,0.6,4.1
+Suriname,0.9,3.8
+Sierra Leone,0.6,3.8
+Andorra,1.4,3.7
+Belize,1.1,3.3
+Burundi,0.9,2.6
+Central African Republic,0.9,2.6
+Cabo Verde,0.5,2.6
+St. Lucia,0.9,2.5
+"Gambia, The",0.8,2.3
+Timor-Leste,0.4,2.2
+Seychelles,0.7,2.1
+Guinea-Bissau,0.4,2.0
+Lesotho,0.9,2.0
+Antigua and Barbuda,0.9,2.0
+Sint Maarten (Dutch part),,1.6
+Solomon Islands,0.4,1.6
+Comoros,0.4,1.4
+Turks and Caicos Islands,,1.4
+Grenada,0.5,1.3
+Vanuatu,0.3,1.1
+St. Kitts and Nevis,0.4,1.1
+St. Vincent and the Grenadines,0.4,1.1
+Samoa,0.3,0.9
+Dominica,0.3,0.7
+Sao Tome and Principe,0.1,0.6
+"Micronesia, Fed. Sts.",0.2,0.5
+Kiribati,0.1,0.3
+Palau,0.1,0.3
+Marshall Islands,0.1,0.3
+Nauru,0.0,0.2
+Tuvalu,0.0,0.1
+Afghanistan,3.5,
+Aruba,1.9,
+Bermuda,3.5,
+Bhutan,0.5,
+Channel Islands,6.4,
+Cuba,30.6,
+Eritrea,0.7,
+Faroe Islands,1.1,
+French Polynesia,3.6,
+Greenland,1.1,
+Isle of Man,1.6,
+Lebanon,17.3,
+Liechtenstein,2.5,
+Monaco,2.7,
+New Caledonia,3.4,
+Qatar,17.8,
+San Marino,1.0,
+Syrian Arab Republic,18.9,
+Tonga,0.2,
+"Venezuela, RB",117.1,
+"Yemen, Rep.",9.7,
