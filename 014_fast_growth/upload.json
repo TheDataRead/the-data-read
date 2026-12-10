@@ -1,0 +1,16 @@
+{
+  "title": "The UAE's population tripled since 2000. The fastest-growing countries",
+  "description": "Which countries' populations grew fastest since 2000? The world grew 33% from 2000 to 2025.\n\nFastest growth (countries over 5 million people):\n- United Arab Emirates: 3.5M to 11.5M (+230%)\n- Chad +147%, Niger +143%, Angola +141%, Oman +141%, Saudi Arabia +129%\n- 6 of the top 10 are in Africa; Nigeria went from 126.4M to 237.5M\n\nIndia +38%, United States +21%, China +11%.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank population estimates (via https://github.com/datasets/population), 2000-2025.\nNotes: Countries over 5 million people. In Gulf states much of the growth is migrant workers.\n\nEvery number is computed from the data linked above.\n\n#population #demographics #shorts",
+  "tags": [
+    "population growth",
+    "UAE",
+    "Africa population",
+    "Nigeria",
+    "demographics",
+    "world population",
+    "migration",
+    "data visualization"
+  ],
+  "pinned_comment": "How much did your country grow? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
