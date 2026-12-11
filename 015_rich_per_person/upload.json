@@ -1,0 +1,16 @@
+{
+  "title": "Richest countries per person: the US is only 5th",
+  "description": "Which countries are richest per person? The world average in 2023 was $13,077 of GDP per person.\n\nTop (countries over 1 million people):\n- Ireland $102,725, Switzerland $99,557, Norway $87,962, Singapore $84,734, United States $81,249 (5th)\n\nBig economies: Germany 13th ($53,503), Japan 23rd ($33,834), China 54th ($12,614), India 108th ($2,469).\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank GDP (current US$) and population (via https://github.com/datasets/gdp and https://github.com/datasets/population), 2023.\nNotes: GDP per person in current US dollars, not adjusted for prices. Ireland's GDP is inflated by multinational profits.\n\nEvery number is computed from the data linked above.\n\n#gdp #economy #shorts",
+  "tags": [
+    "GDP per capita",
+    "richest countries",
+    "Ireland",
+    "Switzerland",
+    "world economy",
+    "income",
+    "standard of living",
+    "data visualization"
+  ],
+  "pinned_comment": "Where does your country rank? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
