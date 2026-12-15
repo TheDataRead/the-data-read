@@ -1,0 +1,16 @@
+{
+  "title": "The 1970s doubled US prices. Which decade had the worst inflation?",
+  "description": "Which decade had the worst inflation in the US?\n\nPrice rise per decade (average per year):\n- 1970s: +112% (7.8%/yr), the worst\n- 1940s: +72% (5.6%/yr)\n- 1980s: +59% (4.7%/yr)\n- 2010s: +19% (1.7%/yr), the calmest\n- 1920s: -17% and 1930s: -16%, prices fell\n- 2020s so far: +24% (4.5%/yr)\n\nFull data table + analysis code: {DATA_LINK}\n\nData: US Bureau of Labor Statistics, CPI-U all items, yearly averages (via https://github.com/datasets/cpi-us), 1920-2025.\nNotes: Decade change from the first to the last year's average CPI. 2020s covers 2020-2025.\n\nEvery number is computed from the data linked above.\n\n#inflation #economy #shorts",
+  "tags": [
+    "inflation",
+    "1970s inflation",
+    "CPI",
+    "cost of living",
+    "US economy",
+    "prices",
+    "deflation",
+    "data visualization"
+  ],
+  "pinned_comment": "Which decade were you born in? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
