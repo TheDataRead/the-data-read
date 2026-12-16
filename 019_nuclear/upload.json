@@ -1,0 +1,16 @@
+{
+  "title": "France runs on nuclear. The world's nuclear share has halved since 1996",
+  "description": "Which countries rely most on nuclear power? (countries making 20+ TWh, 2025)\n\n- France 68.8%, Slovakia 66.4%, Czechia 42.3%, Hungary 40.0%, Finland 39.9%\n- United States 17.4% (but the most nuclear power: 785 TWh), Japan 9.1%, China 4.6%, Germany 0%\n\nWorldwide, nuclear's share peaked at 17.4% in 1996 and was 8.8% in 2025.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: Our World in Data, Energy dataset (Ember; Energy Institute Statistical Review), 2025. https://github.com/owid/energy-data\nNotes: Share of electricity generation. Germany closed its last plants in 2023. 2025 figures are preliminary.\n\nEvery number is computed from the data linked above.\n\n#nuclearpower #energy #shorts",
+  "tags": [
+    "nuclear power",
+    "France",
+    "nuclear energy",
+    "electricity",
+    "energy transition",
+    "Germany nuclear",
+    "clean energy",
+    "data visualization"
+  ],
+  "pinned_comment": "More nuclear, or less, where you live? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
