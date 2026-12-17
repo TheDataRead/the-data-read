@@ -1,0 +1,16 @@
+{
+  "title": "The 10 hottest years on record all came since 2015",
+  "description": "When were the hottest years on record? NASA GISTEMP, 1880-2025 (146 years).\n\nTop 10 (vs 1951-1980 average):\n2024 +1.28°C, 2025 +1.19, 2023 +1.17, 2016 +1.01, 2020 +1.00, 2019 +0.98, 2017 +0.91, 2015 +0.90, 2022 +0.89, 2018 +0.85\n\nAll 10 came since 2015; every year from 2015 to 2025 is in the top 10 except 2021.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: NASA GISTEMP v4 global surface temperature (via https://github.com/datasets/global-temp), 1880-2025.\nNotes: Anomalies vs the 1951-1980 average, not pre-industrial.\n\nEvery number is computed from the data linked above.\n\n#climatechange #globalwarming #shorts",
+  "tags": [
+    "hottest years",
+    "global warming",
+    "climate change",
+    "NASA",
+    "temperature record",
+    "2024 hottest year",
+    "climate data",
+    "data visualization"
+  ],
+  "pinned_comment": "What's the hottest summer you remember? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
