@@ -1,0 +1,16 @@
+{
+  "title": "China's economy hit 76% of America's in 2021. Then it fell back",
+  "description": "Is China's economy catching up with the US? China's GDP as a share of US GDP, in current US dollars:\n\n- 1990: 6%\n- 2000: 12%\n- 2010: 40%\n- 2015: 60%\n- 2020: 69%\n- 2021: 76% (peak; $17.82T vs $23.59T)\n- 2023: 65% ($17.79T vs $27.36T)\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank, GDP in current US dollars (via https://github.com/datasets/gdp), 1960-2023.\nNotes: Current US dollars move with exchange rates. Adjusted for prices (PPP), China's economy is larger than America's.\n\nEvery number is computed from the data linked above.\n\n#china #economy #shorts",
+  "tags": [
+    "China economy",
+    "US economy",
+    "GDP",
+    "China vs US",
+    "world economy",
+    "economic growth",
+    "superpowers",
+    "data visualization"
+  ],
+  "pinned_comment": "Will China's economy pass America's in dollars? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
