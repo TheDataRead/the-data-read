@@ -1,0 +1,18 @@
+{
+  "title": "113 years of US inflation: the worst years, the years prices fell, and where we are now (1913-2026)",
+  "description": "How have US prices changed since 1913? 113 years of inflation: the worst years, the years prices fell, and the 2020s.\n\nChapters:\n{CHAPTERS}\n\nWhat we found:\n- $1 in 1913 = about $34.09 today; the median year had 2.7% inflation\n- Worst years: 1917 (+17.8%), 1918 (+17.3%), 1920 (+15.6%), 1919 (+15.2%), 1947 (+14.4%), 1980 (+13.5%)\n- Prices fell in 13 years; biggest drops 1921 (-10.9%), 1932 (-10.3%); last in 2009\n- Worst decade: 1970s (+112%); calmest: 2010s (1.7%/yr)\n- 2022: +8.0%, highest since 1981; 2025: +2.6%; 12 months to September 2026: +3.7%\n\nFull data table + analysis code: {DATA_LINK}\n\nData: US Bureau of Labor Statistics, CPI-U all items (via https://github.com/datasets/cpi-us), 1913 to September 2026.\nNotes: Yearly inflation from annual average CPI. The CPI is an average basket; individual costs vary.\n\nEvery number is computed from the data linked above.\n\n#data #inflation #economy #dataviz",
+  "tags": [
+    "inflation",
+    "CPI",
+    "cost of living",
+    "US economy",
+    "1970s inflation",
+    "deflation",
+    "Great Depression",
+    "prices",
+    "purchasing power",
+    "data visualization"
+  ],
+  "pinned_comment": "What's the price rise you've noticed most? Tell us. Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
