@@ -1,0 +1,16 @@
+{
+  "title": "Americans trust each other less: 46% in 1972, 32% in 2018",
+  "description": "Do Americans trust each other less than they used to? Share of US adults who say 'most people can be trusted' (General Social Survey):\n\n- 1972: 46%\n- 1984: 49% (the high point)\n- 2014: 30.3% (the low point)\n- 2018: 32%\n\nIn every survey since 1990, fewer than 4 in 10 said most people can be trusted.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: General Social Survey (NORC at the University of Chicago), via Our World in Data (https://github.com/owid/owid-datasets), 1972-2018.\nNotes: Share answering 'most people can be trusted' vs 'can't be too careful' or 'depends'. The series here ends in 2018.\n\nEvery number is computed from the data linked above.\n\n#psychology #trust #shorts",
+  "tags": [
+    "trust",
+    "social trust",
+    "General Social Survey",
+    "psychology",
+    "America",
+    "society",
+    "polarization",
+    "data visualization"
+  ],
+  "pinned_comment": "Do you think most people can be trusted? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
