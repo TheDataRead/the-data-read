@@ -1,0 +1,16 @@
+{
+  "title": "At 89, 42% of Americans live alone. In 1900 it was 3%",
+  "description": "How many Americans live alone, and how has that changed since 1900?\n\n- All adults: 7.6% in 1967, 14.3% in 2018\n- Age 30: 1.4% (1900) to 9.5% (2018)\n- Age 60: 4.3% to 17.7%\n- Age 75: 6.4% to a peak of 31.7% (1980), then 24.8%\n- Age 89: 3.0% to 42.0%\n\nFull data table + analysis code: {DATA_LINK}\n\nData: IPUMS USA census samples (Ruggles et al.) and US Census Bureau, via Our World in Data (https://github.com/owid/owid-datasets), 1900-2018.\nNotes: Share of people living in one-person households. Living alone is not the same as loneliness. The series ends in 2018.\n\nEvery number is computed from the data linked above.\n\n#psychology #loneliness #shorts",
+  "tags": [
+    "living alone",
+    "loneliness",
+    "psychology",
+    "aging",
+    "America",
+    "households",
+    "society",
+    "data visualization"
+  ],
+  "pinned_comment": "Do you live alone, or would you like to? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
