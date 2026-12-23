@@ -1,0 +1,16 @@
+{
+  "title": "The UK cut its CO2 by half since 1973. The world hit a record",
+  "description": "Which big emitters have cut CO2 the most from their peak? (26 countries that peaked above 300 Mt a year)\n\n- Ukraine: -81% since 1987\n- Kuwait: -77% since 1991\n- France: -53% since 1973\n- United Kingdom: -52% since 1973\n- Germany: -49% since 1979\n- Japan: -27% since 2013\n- United States: -18% since 2005\n\nChina, India, Indonesia and four others hit new highs in 2025, and world CO2 set a record: 39 billion tonnes.\n\nFull data table + analysis code: {DATA_LINK}\n\nData: Our World in Data, CO2 dataset (Global Carbon Project), 1950-2025. https://github.com/owid/co2-data\nNotes: Fossil fuel and industry CO2, territorial. Some big cuts followed economic collapse or war. 2025 figures are preliminary.\n\nEvery number is computed from the data linked above.\n\n#co2 #climatechange #shorts",
+  "tags": [
+    "CO2 emissions",
+    "climate change",
+    "carbon emissions",
+    "United Kingdom",
+    "emissions cuts",
+    "Global Carbon Project",
+    "climate data",
+    "data visualization"
+  ],
+  "pinned_comment": "Has your country cut its CO2? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
