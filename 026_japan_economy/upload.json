@@ -1,0 +1,16 @@
+{
+  "title": "Japan was 17.9% of the world economy in 1994. Now it's 4%",
+  "description": "What happened to Japan's share of the world economy? Japan's GDP as a share of world GDP, in current US dollars:\n\n- 1960: 3.5%\n- 1970: 7.2%\n- 1980: 9.9%\n- 1994: 17.9% (peak; $5.0 trillion)\n- 2010: 8.7%\n- 2023: 4.0% ($4.21 trillion)\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank, GDP in current US dollars (via https://github.com/datasets/gdp), 1960-2023.\nNotes: Current US dollars move with exchange rates; a weaker yen shrinks Japan's share in dollars.\n\nEvery number is computed from the data linked above.\n\n#japan #economy #shorts",
+  "tags": [
+    "Japan economy",
+    "world economy",
+    "GDP",
+    "lost decades",
+    "yen",
+    "economics",
+    "Japan",
+    "data visualization"
+  ],
+  "pinned_comment": "Which country do you think will rise next? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
