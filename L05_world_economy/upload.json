@@ -1,0 +1,18 @@
+{
+  "title": "Who owns the world economy? The US, Japan, China and India, 1960-2023",
+  "description": "Who owns the world economy? Each country's share of world GDP, in current US dollars, 1960-2023.\n\nChapters:\n{CHAPTERS}\n\nWhat we found:\n- The world economy grew from $1.4 trillion (1960) to $105.4 trillion (2023)\n- United States: 39.7% (1960), low of 21.1% (2011), 26.0% (2023)\n- Japan: 3.5% (1960), peak 17.9% (1994), 4.0% (2023)\n- China: 4.4% (1960), low of 1.6% (1987), peak 18.3% (2021), 16.9% (2023)\n- Germany 6.2% to 4.2%; United Kingdom 5.4% to 3.2%\n- India: 3.4% of world GDP but 17.8% of world population\n- GDP per person 2023: US $81,200, Japan $33,800, China $12,600, India $2,500 (world $13,100)\n\nFull data table + analysis code: {DATA_LINK}\n\nData: World Bank, GDP in current US dollars and population (via https://github.com/datasets/gdp and https://github.com/datasets/population), 1960-2023.\nNotes: Shares in current US dollars move with exchange rates; adjusted for prices (PPP), China and India are larger.\n\nEvery number is computed from the data linked above.\n\n#economy #gdp #worldeconomy #dataviz",
+  "tags": [
+    "world economy",
+    "GDP",
+    "China economy",
+    "Japan economy",
+    "US economy",
+    "India economy",
+    "economic history",
+    "global economy",
+    "economics",
+    "data visualization"
+  ],
+  "pinned_comment": "Which country will have the biggest slice in 20 years? Spot an error? The data and code are linked (description), so fact-check us. And comment your question: the best ones become videos.",
+  "category": "Education"
+}
